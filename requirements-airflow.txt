@@ -1,0 +1,6 @@
+# Optional integration only; use an isolated Python 3.12 venv on Linux.
+apache-airflow==2.10.5
+# Airflow 2.10.5 sets an attribute on MultiFernet unavailable in cryptography 51.
+cryptography==46.0.7
+pgserver==0.1.4
+psycopg[binary]==3.3.10
